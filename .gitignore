@@ -1,0 +1,13 @@
+*.class
+out/
+
+.env
+.env.*
+!.env.example
+config.properties
+
+.idea/
+*.iml
+
+.DS_Store
+Thumbs.db
